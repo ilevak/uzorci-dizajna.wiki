@@ -1,0 +1,1 @@
+Ovo je zadaća za predmet Uzorci dizajna. Naglašeno je bilo samo par osnovnih uzoraka radi lakšeg procijene drugih kolega.
