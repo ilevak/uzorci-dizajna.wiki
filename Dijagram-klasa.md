@@ -1,0 +1,2 @@
+Na sljedećoj slici prikazan je dijagram klasa ovog projekta te su prikazane prema bojama koje klase sudjeluju u određenom uzorku dizajna. 
+![UML dijagram klasa](https://github.com/ilevak/uzorci-dizajna/blob/master/wiki/Screenshot_1.png)
